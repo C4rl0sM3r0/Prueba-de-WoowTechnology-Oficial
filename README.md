@@ -1,6 +1,6 @@
 # Sistema de Gestión de Citas Médicas
 
-## 📌 Descripción
+##  Descripción
 
 Aplicación web para la gestión de citas médicas.
 Permite crear, editar, eliminar y consultar citas, además de actualizar su estado.
@@ -12,7 +12,7 @@ Desarrollada con arquitectura separada:
 
 ---
 
-## 🎯 Objetivo
+##  Objetivo
 
 Desarrollar una aplicación completa que consuma una API REST, implementando validaciones, persistencia de datos y una interfaz moderna y responsiva.
 
@@ -26,7 +26,7 @@ Usa la carpeta --- citas-medicas --- como la versión oficial (la más actualiza
 La carpeta citas-medicas 0.1 quedará como versión menor o de prueba.
 ---
 
-## 🛠 Tecnologías utilizadas
+##  Tecnologías utilizadas
 
 ### Backend
 
@@ -52,7 +52,7 @@ La carpeta citas-medicas 0.1 quedará como versión menor o de prueba.
 
 ---
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
 ### Backend
 
@@ -80,7 +80,7 @@ La carpeta citas-medicas 0.1 quedará como versión menor o de prueba.
 
 ---
 
-## 📂 Estructura del proyecto
+##  Estructura del proyecto
 
 ```bash
 citas-medicas/
@@ -151,14 +151,14 @@ npm test
 
 ---
 
-## 🌐 Puertos
+##  Puertos
 
 * Frontend: http://localhost:3000
 * Backend: http://localhost:4000
 
 ---
 
-## 🔌 Endpoints
+##  Endpoints
 
 ### Obtener citas
 
