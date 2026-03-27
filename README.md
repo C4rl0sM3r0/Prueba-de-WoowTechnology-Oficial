@@ -129,7 +129,10 @@ cd backend
 npm install
 npm run dev
 ```
-
+si salta algun error puede ser algun conficlto de versiones lo solucionamos con este comando
+---
+npm install --legacy-peer-deps
+---
 ---
 
 ### 3. Frontend
