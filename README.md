@@ -3,7 +3,7 @@
 ##  Descripción
 
 Aplicación web para la gestión de citas médicas.
-Permite crear, editar, eliminar y consultar citas, además de actualizar su estado.
+Permite crear, editar, eliminar y consultar citas, además de actualizar su estado.                                        
 
 Desarrollada con arquitectura separada:
 
