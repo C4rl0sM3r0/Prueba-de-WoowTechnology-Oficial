@@ -223,6 +223,8 @@ backend/database.sqlite
 
 ---
 
+Al momento de modificar datos en la pagina deberemos actualizar la base de datos para que los datos aparezcan en la misma
+
 ##  Scripts
 
 ### Backend
